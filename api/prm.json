@@ -1,5 +1,5 @@
 {
-	"v1/stream": {
-		"method": "POST" 
-	}
+	"v1/stream": {"method": "POST"},
+	"v1/channel": {"method": "POST"},
+	"v1/videos": {"method": "POST"}
 }
